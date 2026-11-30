@@ -1,4 +1,20 @@
 {
+  "Amazon.US.HAndCTV": {
+    "name": "H&C TV",
+    "id": "amzn1.dv.gti.f8b9c1ea-9516-9920-bfd2-7b930a872bdf"
+  },
+  "Amazon.US.France24ES": {
+    "name": "France24 ES",
+    "id": "amzn1.dv.gti.ee3ff461-9816-47ce-b35f-1113e9136363"
+  },
+  "Amazon.US.France24FR": {
+    "name": "France24 FR",
+    "id": "amzn1.dv.gti.3afbb4c4-3cad-4b8d-b28d-fd21824f3d01"
+  },
+  "Amazon.US.France24EN": {
+    "name": "France24 EN",
+    "id": "amzn1.dv.gti.806cccdd-3be2-4e40-9f82-6faa2c822ddc"
+  },
   "Amazon.US.DiscoveryChannelHD": {
     "name": "Discovery Channel HD",
     "id": "amzn1.dv.gti.86c04777-56dc-4b93-a75a-91b97e0c1455"
@@ -26,10 +42,6 @@
   "Amazon.US.ID": {
     "name": "ID",
     "id": "amzn1.dv.gti.c48ddcf5-3be2-4f56-9771-b9d6dcf6e458"
-  },
-  "Amazon.US.HAndCTV": {
-    "name": "H&C TV",
-    "id": "amzn1.dv.gti.f8b9c1ea-9516-9920-bfd2-7b930a872bdf"
   },
   "Amazon.US.TNTSports1": {
     "name": "TNT Sports 1",
@@ -66,18 +78,6 @@
   "Amazon.US.ITVQuiz": {
     "name": "ITVQuiz",
     "id": "amzn1.dv.gti.b3c4c3c7-f18a-4140-a468-c87b26a1edb5"
-  },
-  "Amazon.US.France24ES": {
-    "name": "France24 ES",
-    "id": "amzn1.dv.gti.ee3ff461-9816-47ce-b35f-1113e9136363"
-  },
-  "Amazon.US.France24FR": {
-    "name": "France24 FR",
-    "id": "amzn1.dv.gti.3afbb4c4-3cad-4b8d-b28d-fd21824f3d01"
-  },
-  "Amazon.US.France24EN": {
-    "name": "France24 EN",
-    "id": "amzn1.dv.gti.806cccdd-3be2-4e40-9f82-6faa2c822ddc"
   },
   "Amazon.US.CrimePlusInvestigation": {
     "name": "Crime+Investigation",
