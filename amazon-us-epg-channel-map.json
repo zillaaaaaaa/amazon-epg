@@ -23,21 +23,21 @@
     "name": "MAX Latino East",
     "id": "amzn1.dv.gti.76ba51df-6aec-f8aa-7f4a-4a7071571ec7"
   },
-  "Amazon.US.FoxWeather": {
-    "name": "Fox Weather",
-    "id": "amzn1.dv.gti.8e05601b-5b1b-4368-b193-85502e9e526d"
+  "Amazon.US.MGMPlusMARQUEE": {
+    "name": "MGM+ MARQUEE",
+    "id": "amzn1.dv.gti.46bb6fa7-cbcf-c9c4-b8e7-633673ed528d"
   },
-  "Amazon.US.FoxJustice": {
-    "name": "Fox Justice",
-    "id": "amzn1.dv.gti.c70c1745-7397-434e-8af1-56e19525508c"
+  "Amazon.US.MGMPlusDRIVEIN": {
+    "name": "MGM+ DRIVE-IN",
+    "id": "amzn1.dv.gti.50bb6f4b-bf7a-3390-c329-ff127af9b88d"
   },
-  "Amazon.US.FOXNewsTalk": {
-    "name": "FOX News Talk",
-    "id": "amzn1.dv.gti.affaaa5f-8722-4c54-a4c8-cdb88210e58e"
+  "Amazon.US.MGMPlus": {
+    "name": "MGM+",
+    "id": "amzn1.dv.gti.f8bb6f4c-3669-0311-3748-61e0f9096921"
   },
-  "Amazon.US.LiveNOWbyFOX": {
-    "name": "LiveNOW by FOX",
-    "id": "amzn1.dv.gti.64039d4c-c753-44fc-8f3f-6af8113e4685"
+  "Amazon.US.MGMPlusHITS": {
+    "name": "MGM+ HITS",
+    "id": "amzn1.dv.gti.b4bb6f97-38fc-ed66-6660-c71e04e0a99b"
   },
   "Amazon.US.CNNOriginals": {
     "name": "CNN Originals",
@@ -75,22 +75,6 @@
     "name": "AMC +",
     "id": "amzn1.dv.gti.baba2927-2767-5256-8eca-fcfd2ccc7959"
   },
-  "Amazon.US.MGMPlusMARQUEE": {
-    "name": "MGM+ MARQUEE",
-    "id": "amzn1.dv.gti.46bb6fa7-cbcf-c9c4-b8e7-633673ed528d"
-  },
-  "Amazon.US.MGMPlusDRIVEIN": {
-    "name": "MGM+ DRIVE-IN",
-    "id": "amzn1.dv.gti.50bb6f4b-bf7a-3390-c329-ff127af9b88d"
-  },
-  "Amazon.US.MGMPlus": {
-    "name": "MGM+",
-    "id": "amzn1.dv.gti.f8bb6f4c-3669-0311-3748-61e0f9096921"
-  },
-  "Amazon.US.MGMPlusHITS": {
-    "name": "MGM+ HITS",
-    "id": "amzn1.dv.gti.b4bb6f97-38fc-ed66-6660-c71e04e0a99b"
-  },
   "Amazon.US.beINSPORTS": {
     "name": "beIN SPORTS",
     "id": "amzn1.dv.gti.145396e8-17c3-4fd4-a443-13479d7a5c72"
@@ -98,6 +82,22 @@
   "Amazon.US.beINSPORTSenEspanol": {
     "name": "beIN SPORTS en Español",
     "id": "amzn1.dv.gti.ced1e20d-2e30-4204-86c2-c0fb8b960b7d"
+  },
+  "Amazon.US.FoxWeather": {
+    "name": "Fox Weather",
+    "id": "amzn1.dv.gti.8e05601b-5b1b-4368-b193-85502e9e526d"
+  },
+  "Amazon.US.FoxJustice": {
+    "name": "Fox Justice",
+    "id": "amzn1.dv.gti.c70c1745-7397-434e-8af1-56e19525508c"
+  },
+  "Amazon.US.FOXNewsTalk": {
+    "name": "FOX News Talk",
+    "id": "amzn1.dv.gti.affaaa5f-8722-4c54-a4c8-cdb88210e58e"
+  },
+  "Amazon.US.LiveNOWbyFOX": {
+    "name": "LiveNOW by FOX",
+    "id": "amzn1.dv.gti.64039d4c-c753-44fc-8f3f-6af8113e4685"
   },
   "Amazon.US.France24EN": {
     "name": "France24 EN",
@@ -127,17 +127,13 @@
     "name": "NBA TV HDTV",
     "id": "amzn1.dv.gti.eebae9c5-883f-c79f-abc6-092683038e6d"
   },
-  "Amazon.US.NBCSportsBostonRSN": {
-    "name": "NBC Sports Boston RSN",
-    "id": "amzn1.dv.gti.5a89d406-3fe2-47b7-a820-6274b8de098e"
+  "Amazon.US.NBCSportsBayAreaRSN": {
+    "name": "NBC Sports Bay Area RSN",
+    "id": "amzn1.dv.gti.3a8f4ee1-2593-4ab3-a45c-c207acb7e314"
   },
-  "Amazon.US.NESN": {
-    "name": "NESN",
-    "id": "amzn1.dv.gti.958dd30c-de25-4774-92bc-6583f6b5cb18"
-  },
-  "Amazon.US.NESNPlus": {
-    "name": "NESN+",
-    "id": "amzn1.dv.gti.347a32c5-bb03-4af2-aa0f-9ce2126fb323"
+  "Amazon.US.NBCSportsCaliforniaRSN": {
+    "name": "NBC Sports California RSN",
+    "id": "amzn1.dv.gti.c872a8b6-ad0f-40b8-8265-9c46ac610eed"
   },
   "Amazon.US.HBODrama": {
     "name": "HBO Drama",
@@ -175,9 +171,13 @@
     "name": "Showtime West",
     "id": "amzn1.dv.gti.4aba520c-dc9e-0d00-b782-b51d12895396"
   },
-  "Amazon.US.Boston25": {
-    "name": "Boston 25",
-    "id": "amzn1.dv.gti.1148321e-8a6c-4a69-989a-3b379eddcc92"
+  "Amazon.US.FOX2SanFrancisco": {
+    "name": "FOX 2 San Francisco",
+    "id": "amzn1.dv.gti.43c03840-9291-4249-b042-8d054baf522b"
+  },
+  "Amazon.US.KTVUPlus": {
+    "name": "KTVU Plus",
+    "id": "amzn1.dv.gti.3cdbc456-c2fc-45ae-b9a8-7f75ec8e35c9"
   },
   "Amazon.US.FOXNewsChannel": {
     "name": "FOX News Channel",
@@ -523,9 +523,9 @@
     "name": "CBS News Colorado",
     "id": "amzn1.dv.gti.d0fb83fd-08db-43a1-a00a-ef4a77368fd4"
   },
-  "Amazon.US.WBTSbyPeacock": {
-    "name": "WBTS by Peacock",
-    "id": "amzn1.dv.gti.5bb4ef2c-1b22-489d-8f50-0bd5022e5d3a"
+  "Amazon.US.KNTVbyPeacock": {
+    "name": "KNTV by Peacock",
+    "id": "amzn1.dv.gti.9c7c0b4a-b3d2-4398-90ce-a36b7f93154c"
   },
   "Amazon.US.PremierLeagueTV": {
     "name": "Premier League TV",
@@ -883,13 +883,13 @@
     "name": "Todo Novelas Mas Pasiones",
     "id": "amzn1.dv.gti.a04d3f26-5ccc-46d2-8974-346e4e060712"
   },
-  "Amazon.US.NewHampshirePBSPBSWENH": {
-    "name": "New Hampshire PBS (PBS WENH)",
-    "id": "amzn1.dv.gti.26179e66-a7d6-4cd9-85f1-6e643c648c3f"
+  "Amazon.US.KQEDPBSKQED": {
+    "name": "KQED (PBS KQED)",
+    "id": "amzn1.dv.gti.5cba53f9-c6d9-49ef-ab14-72d625618f75"
   },
-  "Amazon.US.GBHPBSWGBH": {
-    "name": "GBH (PBS WGBH)",
-    "id": "amzn1.dv.gti.8ecb1694-19af-4b38-b688-87e11a2d26c8"
+  "Amazon.US.NorthernCaliforniaPublicMediaPBSKRCB": {
+    "name": "Northern California Public Media (PBS KRCB)",
+    "id": "amzn1.dv.gti.8caa3af3-1e05-4c36-807b-87eaae66b8ce"
   },
   "Amazon.US.Vikings": {
     "name": "Vikings",
@@ -1827,10 +1827,6 @@
     "name": "Nikita",
     "id": "amzn1.dv.gti.b24177e1-d91c-4ac6-ad70-a39112866260"
   },
-  "Amazon.US.SpooksMI5": {
-    "name": "Spooks (MI-5)",
-    "id": "amzn1.dv.gti.a84b78eb-a739-4a57-8308-33c79b1268e6"
-  },
   "Amazon.US.BestofDrPhil": {
     "name": "Best of Dr. Phil",
     "id": "amzn1.dv.gti.8ca071bc-d0a3-4836-93ee-8797199ff4ed"
@@ -2471,10 +2467,6 @@
     "name": "Are You Smarter Than A 5th Grader?",
     "id": "amzn1.dv.gti.8e3c9117-6478-4796-a49c-80ac21ec899f"
   },
-  "Amazon.US.FearFactorUSA": {
-    "name": "Fear Factor USA",
-    "id": "amzn1.dv.gti.8a0f2e87-1611-4ce2-b21e-e2417ccece11"
-  },
   "Amazon.US.WhoWantstobeaMillionaire": {
     "name": "Who Wants to be a Millionaire",
     "id": "amzn1.dv.gti.3360f695-de46-497c-92e8-509bd76dedd2"
@@ -2946,10 +2938,6 @@
   "Amazon.US.TheOsbournes": {
     "name": "The Osbournes",
     "id": "amzn1.dv.gti.bdc6d4d6-2e73-4521-8673-1321a9d9c02c"
-  },
-  "Amazon.US.TheBiggestLoser": {
-    "name": "The Biggest Loser",
-    "id": "amzn1.dv.gti.e29c3ade-8185-4e0e-818c-cacd58daa1dd"
   },
   "Amazon.US.ProjectRunway": {
     "name": "Project Runway",
